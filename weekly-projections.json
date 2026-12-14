@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:25:47.660338+00:00",
+  "generatedAt": "2026-12-14T08:36:14.311155+00:00",
   "source": "SportsGameOdds",
   "league": "NFL",
   "eventCount": 19,
@@ -12,8 +12,8 @@
       "startsAt": "2026-12-15T01:15:00.000Z",
       "markets": {
         "rushing_yards": {
-          "median": 49.5,
-          "mean": 49.17,
+          "median": 48.5,
+          "mean": 48.83,
           "min": 48.5,
           "max": 49.5,
           "bookCount": 6,
@@ -25,23 +25,23 @@
             },
             {
               "id": "bovada",
-              "line": 49.5,
-              "odds": "-115"
+              "line": 48.5,
+              "odds": "-120"
             },
             {
               "id": "caesars",
-              "line": 49.5,
+              "line": 48.5,
               "odds": "-115"
             },
             {
               "id": "draftkings",
-              "line": 49.5,
-              "odds": "-113"
+              "line": 48.5,
+              "odds": "-115"
             },
             {
               "id": "espnbet",
-              "line": 48.5,
-              "odds": "-120"
+              "line": 49.5,
+              "odds": "-115"
             },
             {
               "id": "fanduel",
@@ -61,6 +61,16 @@
               "bookCount": 6
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "rushing_yards": {
+              "median": 48.5,
+              "bookCount": 6
+            }
+          }
         }
       ]
     },
@@ -72,15 +82,15 @@
       "markets": {
         "receiving_yards": {
           "median": 33.5,
-          "mean": 33.33,
-          "min": 32.5,
+          "mean": 33.5,
+          "min": 33.5,
           "max": 33.5,
           "bookCount": 6,
           "books": [
             {
               "id": "betmgm",
-              "line": 32.5,
-              "odds": "-115"
+              "line": 33.5,
+              "odds": "-111"
             },
             {
               "id": "bovada",
@@ -119,7 +129,7 @@
             {
               "id": "betmgm",
               "line": 3.5,
-              "odds": "+130"
+              "odds": "+125"
             },
             {
               "id": "bovada",
@@ -134,7 +144,7 @@
             {
               "id": "draftkings",
               "line": 3.5,
-              "odds": "+115"
+              "odds": "+116"
             },
             {
               "id": "espnbet",
@@ -166,6 +176,20 @@
         },
         {
           "generatedAt": "2026-12-14T04:25:47.660338+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_yards": {
+              "median": 33.5,
+              "bookCount": 6
+            },
+            "receiving_receptions": {
+              "median": 3.5,
+              "bookCount": 6
+            }
+          }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
           "matchup": "PIT @ JAX",
           "markets": {
             "receiving_yards": {
@@ -235,7 +259,7 @@
             {
               "id": "betmgm",
               "line": 17.5,
-              "odds": "-111"
+              "odds": "-115"
             },
             {
               "id": "bovada",
@@ -255,7 +279,7 @@
             {
               "id": "espnbet",
               "line": 15.5,
-              "odds": "-110"
+              "odds": "-115"
             },
             {
               "id": "fanduel",
@@ -293,6 +317,20 @@
               "bookCount": 6
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_receptions": {
+              "median": 1.5,
+              "bookCount": 6
+            },
+            "receiving_yards": {
+              "median": 15.5,
+              "bookCount": 6
+            }
+          }
         }
       ]
     },
@@ -303,21 +341,21 @@
       "startsAt": "2026-12-18T01:15:00.000Z",
       "markets": {
         "passing_yards": {
-          "median": 258.5,
-          "mean": 257.83,
+          "median": 257.5,
+          "mean": 257.17,
           "min": 255.5,
-          "max": 259.5,
+          "max": 258.5,
           "bookCount": 3,
           "books": [
             {
               "id": "caesars",
-              "line": 259.5,
+              "line": 257.5,
               "odds": "-115"
             },
             {
               "id": "draftkings",
               "line": 255.5,
-              "odds": "-113"
+              "odds": "-111"
             },
             {
               "id": "fanduel",
@@ -331,8 +369,13 @@
           "mean": 2.5,
           "min": 2.5,
           "max": 2.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 2.5,
+              "odds": "+149"
+            },
             {
               "id": "draftkings",
               "line": 2.5,
@@ -341,7 +384,7 @@
             {
               "id": "fanduel",
               "line": 2.5,
-              "odds": "+142"
+              "odds": "+152"
             }
           ]
         },
@@ -355,7 +398,7 @@
             {
               "id": "draftkings",
               "line": 0.5,
-              "odds": "+103"
+              "odds": "-102"
             },
             {
               "id": "fanduel",
@@ -369,12 +412,17 @@
           "mean": 19.5,
           "min": 18.5,
           "max": 20.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 19.5,
+              "odds": "-117"
+            },
             {
               "id": "draftkings",
               "line": 18.5,
-              "odds": "-116"
+              "odds": "-107"
             },
             {
               "id": "fanduel",
@@ -385,28 +433,6 @@
         }
       },
       "history": [
-        {
-          "generatedAt": "2026-12-08T06:26:43.080957+00:00",
-          "matchup": "LA @ SF",
-          "markets": {
-            "passing_yards": {
-              "median": 260.5,
-              "bookCount": 3
-            },
-            "rushing_yards": {
-              "median": 15.5,
-              "bookCount": 3
-            },
-            "passing_interceptions": {
-              "median": 0.5,
-              "bookCount": 2
-            },
-            "passing_touchdowns": {
-              "median": 1.5,
-              "bookCount": 3
-            }
-          }
-        },
         {
           "generatedAt": "2026-12-09T00:08:11.312082+00:00",
           "matchup": "LA @ SF",
@@ -560,6 +586,28 @@
               "bookCount": 2
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "SF @ LAC",
+          "markets": {
+            "passing_yards": {
+              "median": 257.5,
+              "bookCount": 3
+            },
+            "passing_touchdowns": {
+              "median": 2.5,
+              "bookCount": 3
+            },
+            "passing_interceptions": {
+              "median": 0.5,
+              "bookCount": 2
+            },
+            "rushing_yards": {
+              "median": 19.5,
+              "bookCount": 3
+            }
+          }
         }
       ]
     },
@@ -574,8 +622,13 @@
           "mean": 64.5,
           "min": 64.5,
           "max": 64.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 64.5,
+              "odds": "-114"
+            },
             {
               "id": "draftkings",
               "line": 64.5,
@@ -593,12 +646,17 @@
           "mean": 3.5,
           "min": 3.5,
           "max": 3.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 3.5,
+              "odds": "-141"
+            },
             {
               "id": "draftkings",
               "line": 3.5,
-              "odds": "-156"
+              "odds": "-146"
             },
             {
               "id": "fanduel",
@@ -612,8 +670,13 @@
           "mean": 33.5,
           "min": 33.5,
           "max": 33.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 33.5,
+              "odds": "-115"
+            },
             {
               "id": "draftkings",
               "line": 33.5,
@@ -628,24 +691,6 @@
         }
       },
       "history": [
-        {
-          "generatedAt": "2026-12-08T06:26:43.080957+00:00",
-          "matchup": "LA @ SF",
-          "markets": {
-            "rushing_yards": {
-              "median": 58.5,
-              "bookCount": 3
-            },
-            "receiving_yards": {
-              "median": 32.5,
-              "bookCount": 3
-            },
-            "receiving_receptions": {
-              "median": 3.5,
-              "bookCount": 3
-            }
-          }
-        },
         {
           "generatedAt": "2026-12-09T00:08:11.312082+00:00",
           "matchup": "LA @ SF",
@@ -771,6 +816,24 @@
               "bookCount": 2
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "SF @ LAC",
+          "markets": {
+            "rushing_yards": {
+              "median": 64.5,
+              "bookCount": 3
+            },
+            "receiving_receptions": {
+              "median": 3.5,
+              "bookCount": 3
+            },
+            "receiving_yards": {
+              "median": 33.5,
+              "bookCount": 3
+            }
+          }
         }
       ]
     },
@@ -805,12 +868,12 @@
             {
               "id": "draftkings",
               "line": 1.5,
-              "odds": "+119"
+              "odds": "+124"
             },
             {
               "id": "espnbet",
               "line": 1.5,
-              "odds": "+125"
+              "odds": "+130"
             },
             {
               "id": "fanduel",
@@ -829,7 +892,7 @@
             {
               "id": "betmgm",
               "line": 12.5,
-              "odds": "-115"
+              "odds": "-120"
             },
             {
               "id": "bovada",
@@ -849,7 +912,7 @@
             {
               "id": "espnbet",
               "line": 12.5,
-              "odds": "-110"
+              "odds": "-115"
             },
             {
               "id": "fanduel",
@@ -957,6 +1020,20 @@
               "bookCount": 6
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_receptions": {
+              "median": 1.5,
+              "bookCount": 6
+            },
+            "receiving_yards": {
+              "median": 12.5,
+              "bookCount": 6
+            }
+          }
         }
       ]
     },
@@ -971,12 +1048,17 @@
           "mean": 2.5,
           "min": 2.5,
           "max": 2.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 2.5,
+              "odds": "-130"
+            },
             {
               "id": "draftkings",
               "line": 2.5,
-              "odds": "-130"
+              "odds": "-124"
             },
             {
               "id": "fanduel",
@@ -987,15 +1069,20 @@
         },
         "receiving_yards": {
           "median": 23.5,
-          "mean": 23.5,
-          "min": 23.5,
+          "mean": 23.17,
+          "min": 22.5,
           "max": 23.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
             {
-              "id": "draftkings",
+              "id": "caesars",
               "line": 23.5,
               "odds": "-113"
+            },
+            {
+              "id": "draftkings",
+              "line": 22.5,
+              "odds": "-116"
             },
             {
               "id": "fanduel",
@@ -1089,6 +1176,20 @@
               "bookCount": 2
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "SF @ LAC",
+          "markets": {
+            "receiving_receptions": {
+              "median": 2.5,
+              "bookCount": 3
+            },
+            "receiving_yards": {
+              "median": 23.5,
+              "bookCount": 3
+            }
+          }
         }
       ]
     },
@@ -1103,12 +1204,17 @@
           "mean": 3.5,
           "min": 3.5,
           "max": 3.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 3.5,
+              "odds": "+101"
+            },
             {
               "id": "draftkings",
               "line": 3.5,
-              "odds": "-105"
+              "odds": "+100"
             },
             {
               "id": "fanduel",
@@ -1122,8 +1228,13 @@
           "mean": 34.5,
           "min": 33.5,
           "max": 35.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 34.5,
+              "odds": "-112"
+            },
             {
               "id": "draftkings",
               "line": 35.5,
@@ -1141,8 +1252,13 @@
           "mean": 8.5,
           "min": 8.5,
           "max": 8.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 8.5,
+              "odds": "-113"
+            },
             {
               "id": "draftkings",
               "line": 8.5,
@@ -1192,6 +1308,24 @@
               "bookCount": 2
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "SF @ LAC",
+          "markets": {
+            "receiving_receptions": {
+              "median": 3.5,
+              "bookCount": 3
+            },
+            "receiving_yards": {
+              "median": 34.5,
+              "bookCount": 3
+            },
+            "rushing_yards": {
+              "median": 8.5,
+              "bookCount": 3
+            }
+          }
         }
       ]
     },
@@ -1203,15 +1337,15 @@
       "markets": {
         "receiving_yards": {
           "median": 41.5,
-          "mean": 42.0,
-          "min": 40.5,
+          "mean": 42.17,
+          "min": 41.5,
           "max": 44.5,
           "bookCount": 6,
           "books": [
             {
               "id": "betmgm",
-              "line": 40.5,
-              "odds": "-115"
+              "line": 41.5,
+              "odds": "-111"
             },
             {
               "id": "bovada",
@@ -1270,7 +1404,7 @@
             {
               "id": "espnbet",
               "line": 3.5,
-              "odds": "+100"
+              "odds": "+105"
             },
             {
               "id": "fanduel",
@@ -1378,6 +1512,20 @@
               "bookCount": 6
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_yards": {
+              "median": 41.5,
+              "bookCount": 6
+            },
+            "receiving_receptions": {
+              "median": 3.5,
+              "bookCount": 6
+            }
+          }
         }
       ]
     },
@@ -1392,12 +1540,17 @@
           "mean": 53.5,
           "min": 53.5,
           "max": 53.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 53.5,
+              "odds": "-113"
+            },
             {
               "id": "draftkings",
               "line": 53.5,
-              "odds": "-111"
+              "odds": "-110"
             },
             {
               "id": "fanduel",
@@ -1411,12 +1564,17 @@
           "mean": 4.5,
           "min": 4.5,
           "max": 4.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 4.5,
+              "odds": "+122"
+            },
             {
               "id": "draftkings",
               "line": 4.5,
-              "odds": "+117"
+              "odds": "+122"
             },
             {
               "id": "fanduel",
@@ -1427,20 +1585,6 @@
         }
       },
       "history": [
-        {
-          "generatedAt": "2026-12-08T06:26:43.080957+00:00",
-          "matchup": "LA @ SF",
-          "markets": {
-            "receiving_yards": {
-              "median": 49.5,
-              "bookCount": 3
-            },
-            "receiving_receptions": {
-              "median": 3.5,
-              "bookCount": 3
-            }
-          }
-        },
         {
           "generatedAt": "2026-12-09T00:08:11.312082+00:00",
           "matchup": "LA @ SF",
@@ -1538,6 +1682,20 @@
               "bookCount": 2
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "SF @ LAC",
+          "markets": {
+            "receiving_yards": {
+              "median": 53.5,
+              "bookCount": 3
+            },
+            "receiving_receptions": {
+              "median": 4.5,
+              "bookCount": 3
+            }
+          }
         }
       ]
     },
@@ -1588,20 +1746,20 @@
         },
         "receiving_yards": {
           "median": 19.5,
-          "mean": 19.83,
+          "mean": 19.5,
           "min": 19.5,
-          "max": 20.5,
+          "max": 19.5,
           "bookCount": 6,
           "books": [
             {
               "id": "betmgm",
               "line": 19.5,
-              "odds": "-115"
+              "odds": "-120"
             },
             {
               "id": "bovada",
-              "line": 20.5,
-              "odds": "-115"
+              "line": 19.5,
+              "odds": "-120"
             },
             {
               "id": "caesars",
@@ -1610,8 +1768,8 @@
             },
             {
               "id": "draftkings",
-              "line": 20.5,
-              "odds": "-112"
+              "line": 19.5,
+              "odds": "-116"
             },
             {
               "id": "espnbet",
@@ -1724,6 +1882,20 @@
               "bookCount": 6
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_receptions": {
+              "median": 2.5,
+              "bookCount": 6
+            },
+            "receiving_yards": {
+              "median": 19.5,
+              "bookCount": 6
+            }
+          }
         }
       ]
     },
@@ -1743,7 +1915,7 @@
             {
               "id": "betmgm",
               "line": 4.5,
-              "odds": "-130"
+              "odds": "-135"
             },
             {
               "id": "bovada",
@@ -1758,7 +1930,7 @@
             {
               "id": "draftkings",
               "line": 4.5,
-              "odds": "-139"
+              "odds": "-140"
             },
             {
               "id": "espnbet",
@@ -1774,7 +1946,7 @@
         },
         "receiving_yards": {
           "median": 53.5,
-          "mean": 53.5,
+          "mean": 53.67,
           "min": 52.5,
           "max": 54.5,
           "bookCount": 6,
@@ -1786,8 +1958,8 @@
             },
             {
               "id": "bovada",
-              "line": 52.5,
-              "odds": "-115"
+              "line": 53.5,
+              "odds": "-116"
             },
             {
               "id": "caesars",
@@ -1840,6 +2012,20 @@
               "bookCount": 6
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_receptions": {
+              "median": 4.5,
+              "bookCount": 6
+            },
+            "receiving_yards": {
+              "median": 53.5,
+              "bookCount": 6
+            }
+          }
         }
       ]
     },
@@ -1851,25 +2037,30 @@
       "markets": {
         "rushing_yards": {
           "median": 54.5,
-          "mean": 53.9,
-          "min": 52.5,
+          "mean": 54.33,
+          "min": 53.5,
           "max": 54.5,
-          "bookCount": 5,
+          "bookCount": 6,
           "books": [
+            {
+              "id": "betmgm",
+              "line": 53.5,
+              "odds": "-115"
+            },
             {
               "id": "bovada",
               "line": 54.5,
-              "odds": "-114"
+              "odds": "-115"
             },
             {
               "id": "caesars",
-              "line": 53.5,
+              "line": 54.5,
               "odds": "+102"
             },
             {
               "id": "draftkings",
-              "line": 52.5,
-              "odds": "-113"
+              "line": 54.5,
+              "odds": "-111"
             },
             {
               "id": "espnbet",
@@ -1898,7 +2089,7 @@
             {
               "id": "bovada",
               "line": 2.5,
-              "odds": "-125"
+              "odds": "-120"
             },
             {
               "id": "caesars",
@@ -1908,7 +2099,7 @@
             {
               "id": "draftkings",
               "line": 2.5,
-              "odds": "-122"
+              "odds": "-118"
             },
             {
               "id": "espnbet",
@@ -1931,13 +2122,13 @@
           "books": [
             {
               "id": "betmgm",
-              "line": 17.5,
-              "odds": "-120"
+              "line": 18.5,
+              "odds": "-111"
             },
             {
               "id": "bovada",
               "line": 17.5,
-              "odds": "-119"
+              "odds": "-120"
             },
             {
               "id": "caesars",
@@ -1946,8 +2137,8 @@
             },
             {
               "id": "draftkings",
-              "line": 18.5,
-              "odds": "-109"
+              "line": 17.5,
+              "odds": "-115"
             },
             {
               "id": "espnbet",
@@ -2042,6 +2233,24 @@
             "rushing_yards": {
               "median": 54.5,
               "bookCount": 5
+            },
+            "receiving_receptions": {
+              "median": 2.5,
+              "bookCount": 6
+            },
+            "receiving_yards": {
+              "median": 17.5,
+              "bookCount": 6
+            }
+          }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "rushing_yards": {
+              "median": 54.5,
+              "bookCount": 6
             },
             "receiving_receptions": {
               "median": 2.5,
@@ -2168,6 +2377,20 @@
               "bookCount": 6
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_receptions": {
+              "median": 3.5,
+              "bookCount": 6
+            },
+            "receiving_yards": {
+              "median": 37.0,
+              "bookCount": 6
+            }
+          }
         }
       ]
     },
@@ -2178,21 +2401,21 @@
       "startsAt": "2026-12-18T01:15:00.000Z",
       "markets": {
         "passing_yards": {
-          "median": 213.5,
-          "mean": 212.17,
-          "min": 208.5,
-          "max": 214.5,
+          "median": 209.5,
+          "mean": 209.17,
+          "min": 204.5,
+          "max": 213.5,
           "bookCount": 3,
           "books": [
             {
               "id": "caesars",
-              "line": 214.5,
+              "line": 209.5,
               "odds": "-115"
             },
             {
               "id": "draftkings",
-              "line": 208.5,
-              "odds": "-112"
+              "line": 204.5,
+              "odds": "-113"
             },
             {
               "id": "fanduel",
@@ -2206,17 +2429,22 @@
           "mean": 1.5,
           "min": 1.5,
           "max": 1.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 1.5,
+              "odds": "+178"
+            },
             {
               "id": "draftkings",
               "line": 1.5,
-              "odds": "+181"
+              "odds": "+189"
             },
             {
               "id": "fanduel",
               "line": 1.5,
-              "odds": "+174"
+              "odds": "+172"
             }
           ]
         },
@@ -2230,7 +2458,7 @@
             {
               "id": "draftkings",
               "line": 0.5,
-              "odds": "-152"
+              "odds": "-181"
             },
             {
               "id": "fanduel",
@@ -2241,9 +2469,9 @@
         },
         "rushing_yards": {
           "median": 25.5,
-          "mean": 25.83,
+          "mean": 25.5,
           "min": 25.5,
-          "max": 26.5,
+          "max": 25.5,
           "bookCount": 3,
           "books": [
             {
@@ -2253,8 +2481,8 @@
             },
             {
               "id": "draftkings",
-              "line": 26.5,
-              "odds": "-110"
+              "line": 25.5,
+              "odds": "-111"
             },
             {
               "id": "fanduel",
@@ -2396,6 +2624,28 @@
               "bookCount": 3
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "SF @ LAC",
+          "markets": {
+            "passing_yards": {
+              "median": 209.5,
+              "bookCount": 3
+            },
+            "passing_touchdowns": {
+              "median": 1.5,
+              "bookCount": 3
+            },
+            "passing_interceptions": {
+              "median": 0.5,
+              "bookCount": 2
+            },
+            "rushing_yards": {
+              "median": 25.5,
+              "bookCount": 3
+            }
+          }
         }
       ]
     },
@@ -2410,8 +2660,13 @@
           "mean": 31.5,
           "min": 31.5,
           "max": 31.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 31.5,
+              "odds": "-113"
+            },
             {
               "id": "draftkings",
               "line": 31.5,
@@ -2445,6 +2700,16 @@
               "bookCount": 2
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "SF @ LAC",
+          "markets": {
+            "rushing_yards": {
+              "median": 31.5,
+              "bookCount": 3
+            }
+          }
         }
       ]
     },
@@ -2459,12 +2724,17 @@
           "mean": 2.5,
           "min": 2.5,
           "max": 2.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 2.5,
+              "odds": "-154"
+            },
             {
               "id": "draftkings",
               "line": 2.5,
-              "odds": "-158"
+              "odds": "-164"
             },
             {
               "id": "fanduel",
@@ -2478,12 +2748,17 @@
           "mean": 29.5,
           "min": 29.5,
           "max": 29.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 29.5,
+              "odds": "-114"
+            },
             {
               "id": "draftkings",
               "line": 29.5,
-              "odds": "-109"
+              "odds": "-114"
             },
             {
               "id": "fanduel",
@@ -2521,6 +2796,20 @@
               "bookCount": 2
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "SF @ LAC",
+          "markets": {
+            "receiving_receptions": {
+              "median": 2.5,
+              "bookCount": 3
+            },
+            "receiving_yards": {
+              "median": 29.5,
+              "bookCount": 3
+            }
+          }
         }
       ]
     },
@@ -2531,16 +2820,21 @@
       "startsAt": "2026-12-18T01:15:00.000Z",
       "markets": {
         "receiving_yards": {
-          "median": 58.0,
-          "mean": 58.0,
+          "median": 58.5,
+          "mean": 58.17,
           "min": 57.5,
           "max": 58.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 58.5,
+              "odds": "-115"
+            },
             {
               "id": "draftkings",
               "line": 57.5,
-              "odds": "-112"
+              "odds": "-111"
             },
             {
               "id": "fanduel",
@@ -2554,12 +2848,17 @@
           "mean": 4.5,
           "min": 4.5,
           "max": 4.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 4.5,
+              "odds": "-104"
+            },
             {
               "id": "draftkings",
               "line": 4.5,
-              "odds": "-116"
+              "odds": "-115"
             },
             {
               "id": "fanduel",
@@ -2653,6 +2952,20 @@
               "bookCount": 2
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "SF @ LAC",
+          "markets": {
+            "receiving_yards": {
+              "median": 58.5,
+              "bookCount": 3
+            },
+            "receiving_receptions": {
+              "median": 4.5,
+              "bookCount": 3
+            }
+          }
         }
       ]
     },
@@ -2663,30 +2976,30 @@
       "startsAt": "2026-12-15T01:15:00.000Z",
       "markets": {
         "passing_yards": {
-          "median": 182.5,
-          "mean": 182.0,
-          "min": 177.5,
+          "median": 181.0,
+          "mean": 181.33,
+          "min": 178.5,
           "max": 184.5,
           "bookCount": 6,
           "books": [
             {
               "id": "betmgm",
-              "line": 177.5,
+              "line": 178.5,
               "odds": "-115"
             },
             {
               "id": "bovada",
-              "line": 182.5,
+              "line": 180.5,
               "odds": "-115"
             },
             {
               "id": "caesars",
-              "line": 182.5,
+              "line": 181.5,
               "odds": "-112"
             },
             {
               "id": "draftkings",
-              "line": 182.5,
+              "line": 180.5,
               "odds": "-112"
             },
             {
@@ -2736,7 +3049,7 @@
             {
               "id": "fanduel",
               "line": 0.5,
-              "odds": "-205"
+              "odds": "-215"
             }
           ]
         },
@@ -2755,7 +3068,7 @@
             {
               "id": "bovada",
               "line": 0.5,
-              "odds": "-160"
+              "odds": "-145"
             },
             {
               "id": "caesars",
@@ -2765,12 +3078,12 @@
             {
               "id": "draftkings",
               "line": 0.5,
-              "odds": "-156"
+              "odds": "-141"
             },
             {
               "id": "espnbet",
               "line": 0.5,
-              "odds": "-155"
+              "odds": "-150"
             },
             {
               "id": "fanduel",
@@ -2937,6 +3250,28 @@
               "bookCount": 2
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "passing_yards": {
+              "median": 181.0,
+              "bookCount": 6
+            },
+            "passing_touchdowns": {
+              "median": 0.5,
+              "bookCount": 6
+            },
+            "passing_interceptions": {
+              "median": 0.5,
+              "bookCount": 6
+            },
+            "rushing_yards": {
+              "median": 15.0,
+              "bookCount": 2
+            }
+          }
         }
       ]
     },
@@ -2948,15 +3283,15 @@
       "markets": {
         "receiving_yards": {
           "median": 12.5,
-          "mean": 12.5,
-          "min": 11.5,
+          "mean": 12.67,
+          "min": 12.5,
           "max": 13.5,
           "bookCount": 6,
           "books": [
             {
               "id": "betmgm",
-              "line": 11.5,
-              "odds": "-120"
+              "line": 12.5,
+              "odds": "-111"
             },
             {
               "id": "bovada",
@@ -2995,7 +3330,7 @@
             {
               "id": "betmgm",
               "line": 1.5,
-              "odds": "+115"
+              "odds": "+120"
             },
             {
               "id": "bovada",
@@ -3095,6 +3430,20 @@
               "bookCount": 6
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_yards": {
+              "median": 12.5,
+              "bookCount": 6
+            },
+            "receiving_receptions": {
+              "median": 1.5,
+              "bookCount": 6
+            }
+          }
         }
       ]
     },
@@ -3105,16 +3454,21 @@
       "startsAt": "2026-12-18T01:15:00.000Z",
       "markets": {
         "receiving_yards": {
-          "median": 56.5,
-          "mean": 56.5,
+          "median": 55.5,
+          "mean": 55.83,
           "min": 55.5,
-          "max": 57.5,
-          "bookCount": 2,
+          "max": 56.5,
+          "bookCount": 3,
           "books": [
             {
+              "id": "caesars",
+              "line": 55.5,
+              "odds": "-115"
+            },
+            {
               "id": "draftkings",
-              "line": 57.5,
-              "odds": "-110"
+              "line": 56.5,
+              "odds": "-112"
             },
             {
               "id": "fanduel",
@@ -3128,12 +3482,17 @@
           "mean": 3.5,
           "min": 3.5,
           "max": 3.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 3.5,
+              "odds": "-148"
+            },
             {
               "id": "draftkings",
               "line": 3.5,
-              "odds": "-163"
+              "odds": "-153"
             },
             {
               "id": "fanduel",
@@ -3144,20 +3503,6 @@
         }
       },
       "history": [
-        {
-          "generatedAt": "2026-12-08T06:26:43.080957+00:00",
-          "matchup": "LA @ SF",
-          "markets": {
-            "receiving_yards": {
-              "median": 56.5,
-              "bookCount": 3
-            },
-            "receiving_receptions": {
-              "median": 3.5,
-              "bookCount": 3
-            }
-          }
-        },
         {
           "generatedAt": "2026-12-09T00:08:11.312082+00:00",
           "matchup": "LA @ SF",
@@ -3255,6 +3600,20 @@
               "bookCount": 2
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "SF @ LAC",
+          "markets": {
+            "receiving_yards": {
+              "median": 55.5,
+              "bookCount": 3
+            },
+            "receiving_receptions": {
+              "median": 3.5,
+              "bookCount": 3
+            }
+          }
         }
       ]
     },
@@ -3284,7 +3643,7 @@
             {
               "id": "draftkings",
               "line": 10.5,
-              "odds": "-113"
+              "odds": "-114"
             },
             {
               "id": "espnbet",
@@ -3361,6 +3720,20 @@
               "bookCount": 5
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_yards": {
+              "median": 9.5,
+              "bookCount": 5
+            },
+            "receiving_receptions": {
+              "median": 1.5,
+              "bookCount": 5
+            }
+          }
         }
       ]
     },
@@ -3371,16 +3744,21 @@
       "startsAt": "2026-12-18T01:15:00.000Z",
       "markets": {
         "rushing_yards": {
-          "median": 61.0,
-          "mean": 61.0,
-          "min": 60.5,
+          "median": 61.5,
+          "mean": 61.5,
+          "min": 61.5,
           "max": 61.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
             {
+              "id": "caesars",
+              "line": 61.5,
+              "odds": "-113"
+            },
+            {
               "id": "draftkings",
-              "line": 60.5,
-              "odds": "-115"
+              "line": 61.5,
+              "odds": "-113"
             },
             {
               "id": "fanduel",
@@ -3394,12 +3772,17 @@
           "mean": 1.5,
           "min": 1.5,
           "max": 1.5,
-          "bookCount": 2,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 1.5,
+              "odds": "-104"
+            },
             {
               "id": "draftkings",
               "line": 1.5,
-              "odds": "+102"
+              "odds": "-108"
             },
             {
               "id": "fanduel",
@@ -3409,20 +3792,25 @@
           ]
         },
         "receiving_yards": {
-          "median": 6.5,
-          "mean": 6.5,
+          "median": 7.5,
+          "mean": 7.17,
           "min": 6.5,
-          "max": 6.5,
-          "bookCount": 2,
+          "max": 7.5,
+          "bookCount": 3,
           "books": [
+            {
+              "id": "caesars",
+              "line": 7.5,
+              "odds": "-109"
+            },
             {
               "id": "draftkings",
               "line": 6.5,
-              "odds": "-118"
+              "odds": "-123"
             },
             {
               "id": "fanduel",
-              "line": 6.5,
+              "line": 7.5,
               "odds": "-114"
             }
           ]
@@ -3534,6 +3922,24 @@
             "receiving_yards": {
               "median": 6.5,
               "bookCount": 2
+            }
+          }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "SF @ LAC",
+          "markets": {
+            "rushing_yards": {
+              "median": 61.5,
+              "bookCount": 3
+            },
+            "receiving_receptions": {
+              "median": 1.5,
+              "bookCount": 3
+            },
+            "receiving_yards": {
+              "median": 7.5,
+              "bookCount": 3
             }
           }
         }
@@ -3722,6 +4128,20 @@
               "bookCount": 6
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_yards": {
+              "median": 20.5,
+              "bookCount": 6
+            },
+            "receiving_receptions": {
+              "median": 2.5,
+              "bookCount": 6
+            }
+          }
         }
       ]
     },
@@ -3767,15 +4187,15 @@
         },
         "rushing_yards": {
           "median": 30.5,
-          "mean": 30.5,
-          "min": 29.5,
-          "max": 31.5,
+          "mean": 31.17,
+          "min": 30.5,
+          "max": 33.5,
           "bookCount": 6,
           "books": [
             {
               "id": "betmgm",
-              "line": 29.5,
-              "odds": "-120"
+              "line": 30.5,
+              "odds": "-115"
             },
             {
               "id": "bovada",
@@ -3784,18 +4204,18 @@
             },
             {
               "id": "caesars",
-              "line": 30.5,
-              "odds": "-114"
-            },
-            {
-              "id": "draftkings",
               "line": 31.5,
               "odds": "-114"
             },
             {
+              "id": "draftkings",
+              "line": 33.5,
+              "odds": "-108"
+            },
+            {
               "id": "espnbet",
               "line": 30.5,
-              "odds": "-120"
+              "odds": "-125"
             },
             {
               "id": "fanduel",
@@ -3814,12 +4234,12 @@
             {
               "id": "betmgm",
               "line": 1.5,
-              "odds": "-135"
+              "odds": "-130"
             },
             {
               "id": "bovada",
               "line": 1.5,
-              "odds": "-125"
+              "odds": "-120"
             },
             {
               "id": "caesars",
@@ -3829,12 +4249,12 @@
             {
               "id": "draftkings",
               "line": 1.5,
-              "odds": "-123"
+              "odds": "-118"
             },
             {
               "id": "espnbet",
               "line": 1.5,
-              "odds": "-130"
+              "odds": "-125"
             },
             {
               "id": "fanduel",
@@ -3934,6 +4354,24 @@
               "bookCount": 6
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_yards": {
+              "median": 7.5,
+              "bookCount": 5
+            },
+            "rushing_yards": {
+              "median": 30.5,
+              "bookCount": 6
+            },
+            "receiving_receptions": {
+              "median": 1.5,
+              "bookCount": 6
+            }
+          }
         }
       ]
     },
@@ -4012,7 +4450,7 @@
             {
               "id": "espnbet",
               "line": 14.5,
-              "odds": "-120"
+              "odds": "-115"
             },
             {
               "id": "fanduel",
@@ -4050,6 +4488,20 @@
               "bookCount": 6
             }
           }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "receiving_receptions": {
+              "median": 1.5,
+              "bookCount": 6
+            },
+            "receiving_yards": {
+              "median": 14.5,
+              "bookCount": 6
+            }
+          }
         }
       ]
     },
@@ -4061,30 +4513,30 @@
       "markets": {
         "passing_yards": {
           "median": 228.5,
-          "mean": 228.67,
+          "mean": 228.33,
           "min": 227.5,
           "max": 229.5,
           "bookCount": 6,
           "books": [
             {
               "id": "betmgm",
-              "line": 227.5,
+              "line": 228.5,
               "odds": "-115"
             },
             {
               "id": "bovada",
               "line": 228.5,
-              "odds": "-115"
+              "odds": "-114"
             },
             {
               "id": "caesars",
-              "line": 228.5,
+              "line": 227.5,
               "odds": "-112"
             },
             {
               "id": "draftkings",
-              "line": 228.5,
-              "odds": "-111"
+              "line": 227.5,
+              "odds": "-113"
             },
             {
               "id": "espnbet",
@@ -4093,14 +4545,14 @@
             },
             {
               "id": "fanduel",
-              "line": 229.5,
+              "line": 228.5,
               "odds": "-113"
             }
           ]
         },
         "rushing_yards": {
-          "median": 9.5,
-          "mean": 12.0,
+          "median": 10.5,
+          "mean": 12.67,
           "min": 9.5,
           "max": 24.5,
           "bookCount": 6,
@@ -4112,27 +4564,27 @@
             },
             {
               "id": "bovada",
-              "line": 9.5,
-              "odds": "-120"
+              "line": 10.5,
+              "odds": "-110"
             },
             {
               "id": "caesars",
-              "line": 9.5,
-              "odds": "-125"
+              "line": 10.5,
+              "odds": "-115"
             },
             {
               "id": "draftkings",
-              "line": 9.5,
-              "odds": "-118"
+              "line": 10.5,
+              "odds": "-106"
             },
             {
               "id": "espnbet",
               "line": 9.5,
-              "odds": "-120"
+              "odds": "-135"
             },
             {
               "id": "fanduel",
-              "line": 9.5,
+              "line": 10.5,
               "odds": "-113"
             }
           ]
@@ -4152,17 +4604,17 @@
             {
               "id": "bovada",
               "line": 0.5,
-              "odds": "-135"
+              "odds": "-125"
             },
             {
               "id": "caesars",
               "line": 0.5,
-              "odds": "-137"
+              "odds": "-132"
             },
             {
               "id": "draftkings",
               "line": 0.5,
-              "odds": "-131"
+              "odds": "-124"
             },
             {
               "id": "espnbet",
@@ -4172,7 +4624,7 @@
             {
               "id": "fanduel",
               "line": 0.5,
-              "odds": "-138"
+              "odds": "-132"
             }
           ]
         },
@@ -4206,12 +4658,12 @@
             {
               "id": "espnbet",
               "line": 1.5,
-              "odds": "+115"
+              "odds": "+120"
             },
             {
               "id": "fanduel",
               "line": 1.5,
-              "odds": "+122"
+              "odds": "+125"
             }
           ]
         }
@@ -4351,6 +4803,28 @@
             },
             "rushing_yards": {
               "median": 9.5,
+              "bookCount": 6
+            },
+            "passing_interceptions": {
+              "median": 0.5,
+              "bookCount": 6
+            },
+            "passing_touchdowns": {
+              "median": 1.5,
+              "bookCount": 6
+            }
+          }
+        },
+        {
+          "generatedAt": "2026-12-14T08:36:14.311155+00:00",
+          "matchup": "PIT @ JAX",
+          "markets": {
+            "passing_yards": {
+              "median": 228.5,
+              "bookCount": 6
+            },
+            "rushing_yards": {
+              "median": 10.5,
               "bookCount": 6
             },
             "passing_interceptions": {
